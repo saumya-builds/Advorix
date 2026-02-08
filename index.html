@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Advorix Technologies - Empowering Digital Innovation">
+    <title>Advorix Technologies | Home</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar (Sticky, Glassmorphism) -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo-wrapper">
+                <!-- Use actual logo image path -->
+                <img src="assets/images/logo.svg" alt="Advorix Logo" class="logo-img">
+            </a>
+
+            <nav>
+                <button class="hamburger" id="menu-toggle" aria-label="Toggle Menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="careers.html" class="nav-link">Careers</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                <!-- Default Icon (Moon) -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section (Centered, Big Typography, Grid Background) -->
+    <section class="hero bg-grid section-padding">
+        <div class="container">
+            <h1 class="animate-on-scroll">
+                Empowering Digital<br>Innovation.
+            </h1>
+            <p class="animate-on-scroll delay-100">
+                Advorix Technologies delivers scalable, future-ready software solutions to help your business thrive in
+                the digital age.
+            </p>
+            <div class="hero-actions animate-on-scroll delay-200">
+                <a href="services.html" class="btn btn-primary btn-lg">View Services</a>
+                <a href="contact.html" class="btn btn-outline btn-lg">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section (Shadcn Cards) -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="grid-cols-4">
+                <!-- Card 1 -->
+                <div class="card animate-on-scroll delay-100">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Innovation First</h3>
+                    </div>
+                    <p>Leveraging cutting-edge technologies like AI and blockchain to keep you ahead.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card animate-on-scroll delay-200">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3>Expert Team</h3>
+                    </div>
+                    <p>A dedicated team of senior engineers and designers committed to excellence.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card animate-on-scroll delay-300">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <h3>Security Focus</h3>
+                    </div>
+                    <p>Enterprise-grade security protocols built into every layer of our solutions.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card animate-on-scroll delay-300">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <path
+                                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Global Scale</h3>
+                    </div>
+                    <p>Cloud-native architecture designed to scale seamlessly with your growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section class="section-padding" style="background-color: hsl(var(--secondary) / 0.3);">
+        <div class="container text-center">
+            <h2 class="animate-on-scroll">What We Build</h2>
+            <p class="animate-on-scroll delay-100" style="max-width: 600px; margin: 0 auto 3rem;">
+                From intuitive mobile apps to complex enterprise systems, we transform ideas into reality.
+            </p>
+
+            <div class="grid-cols-3">
+                <!-- Service 1 -->
+                <div class="card animate-on-scroll delay-100">
+                    <div class="card-header">
+                        <h3>Web Development</h3>
+                    </div>
+                    <p>React, Next.js, and modern frontend architectures for blazing fast web apps.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="card animate-on-scroll delay-200">
+                    <div class="card-header">
+                        <h3>Mobile Apps</h3>
+                    </div>
+                    <p>Native iOS and Android development using Swift, Kotlin, and React Native.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="card animate-on-scroll delay-300">
+                    <div class="card-header">
+                        <h3>Machine Learning</h3>
+                    </div>
+                    <p>Data analysis, predictive models, and AI integration for smarter business decisions.</p>
+                </div>
+            </div>
+
+            <a href="services.html" class="btn btn-primary mt-8 animate-on-scroll">Explore All Services</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="grid-cols-4 footer-links">
+                <div>
+                    <h4 style="font-size: 1.1rem; color: hsl(var(--foreground));">Advorix.</h4>
+                    <p>Innovating the future.</p>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Web Development</a></li>
+                        <li><a href="services.html">Mobile Apps</a></li>
+                        <li><a href="services.html">Cloud Solutions</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center mt-8" style="border-top: 1px solid hsl(var(--border)); padding-top: 2rem;">
+                <p>&copy; 2026 Advorix Technologies. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

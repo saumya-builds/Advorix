@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | Advorix Technologies</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="assets/icons/favicon.ico">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo-wrapper">
+                <img src="assets/images/logo.svg" alt="Advorix Logo" class="logo-img">
+            </a>
+
+            <nav>
+                <button class="hamburger" id="menu-toggle" aria-label="Toggle Menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="careers.html" class="nav-link active">Careers</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Header Section -->
+    <section class="section-padding text-center">
+        <div class="container" style="max-width: 800px;">
+            <h1 class="animate-on-scroll">Join the <span style="color: hsl(var(--primary));">Extraordinary.</span></h1>
+            <p class="animate-on-scroll delay-100">
+                Work on challenging problems with smart people who care.
+            </p>
+        </div>
+    </section>
+
+    <!-- Job Listings (Shadcn List-style Cards) -->
+    <section class="section-padding" style="padding-top: 0;">
+        <div class="container" style="max-width: 900px;">
+
+            <!-- Job 1 -->
+            <div class="card animate-on-scroll delay-100"
+                style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                <div>
+                    <h3 style="margin-bottom: 0.5rem;">Senior Software Engineer</h3>
+                    <p style="font-size: 0.9rem; color: hsl(var(--muted-foreground));">Remote &bull; Full-time &bull;
+                        Engineering</p>
+                </div>
+                <!-- Action -->
+                <a href="#" class="btn btn-primary" onclick="alert('Application Feature Coming Soon!')">Apply Now</a>
+            </div>
+
+            <!-- Job 2 -->
+            <div class="card animate-on-scroll delay-200"
+                style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                <div>
+                    <h3 style="margin-bottom: 0.5rem;">Product Designer</h3>
+                    <p style="font-size: 0.9rem; color: hsl(var(--muted-foreground));">New York, NY &bull; Full-time
+                        &bull; Design</p>
+                </div>
+                <a href="#" class="btn btn-outline" onclick="alert('Application Feature Coming Soon!')">Apply Now</a>
+            </div>
+
+            <!-- Job 3 -->
+            <div class="card animate-on-scroll delay-300"
+                style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <h3 style="margin-bottom: 0.5rem;">Marketing Specialist</h3>
+                    <p style="font-size: 0.9rem; color: hsl(var(--muted-foreground));">London, UK &bull; Contract &bull;
+                        Marketing</p>
+                </div>
+                <a href="#" class="btn btn-outline" onclick="alert('Application Feature Coming Soon!')">Apply Now</a>
+            </div>
+
+            <div class="text-center mt-8 animate-on-scroll delay-300">
+                <p>Don't see a role for you? <a href="#"
+                        style="color: hsl(var(--primary)); text-decoration: underline;">Email us your resume.</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 Advorix Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

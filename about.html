@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Advorix Technologies</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="assets/icons/favicon.ico">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo-wrapper">
+                <img src="assets/images/logo.svg" alt="Advorix Logo" class="logo-img">
+            </a>
+
+            <nav>
+                <button class="hamburger" id="menu-toggle" aria-label="Toggle Menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link active">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="careers.html" class="nav-link">Careers</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="section-padding"
+        style="background-image: linear-gradient(180deg, hsl(var(--secondary) / 0.3) 0%, hsl(var(--background)) 100%);">
+        <div class="container text-center" style="max-width: 800px;">
+            <h1 class="animate-on-scroll">Mission-Driven Innovation.</h1>
+            <p class="animate-on-scroll delay-100">
+                Advorix was founded on the belief that technology should solve real problems, not create them.
+            </p>
+        </div>
+    </section>
+
+    <!-- Company Overview -->
+    <section class="section-padding" style="padding-top: 0;">
+        <div class="container">
+            <div class="grid-cols-2" style="align-items: center;">
+                <div class="animate-on-scroll delay-100">
+                    <h2 style="margin-bottom: 1.5rem;">Who We Are</h2>
+                    <p>We are a global team of developers, designers, and strategists. Since our inception in 2020, we
+                        have partnered with startups and Fortune 500 companies alike to deliver software that makes a
+                        difference.</p>
+                    <p>Our approach is simple: listen first, plan second, and execute with precision. We don't just
+                        write code; we build extensions of your business.</p>
+                </div>
+                <!-- Placeholder for About Image -->
+                <div class="animate-on-scroll delay-200">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Advorix Team Collaboration"
+                        style="width: 100%; border-radius: var(--radius); box-shadow: var(--shadow-lg);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values -->
+    <section class="section-padding bg-grid" style="border-top: 1px solid hsl(var(--border));">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2>Our Values</h2>
+            </div>
+
+            <div class="grid-cols-4 mt-8">
+                <div class="card animate-on-scroll delay-100">
+                    <div class="card-header">
+                        <h3>Integrity</h3>
+                    </div>
+                    <p>Transparent communication at every step.</p>
+                </div>
+                <div class="card animate-on-scroll delay-200">
+                    <div class="card-header">
+                        <h3>Excellence</h3>
+                    </div>
+                    <p>Good enough is never enough.</p>
+                </div>
+                <div class="card animate-on-scroll delay-300">
+                    <div class="card-header">
+                        <h3>Teamwork</h3>
+                    </div>
+                    <p>We win together and lose together.</p>
+                </div>
+                <div class="card animate-on-scroll delay-300">
+                    <div class="card-header">
+                        <h3>Impact</h3>
+                    </div>
+                    <p>Focusing on results that matter.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 Advorix Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
